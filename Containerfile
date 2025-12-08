@@ -21,7 +21,7 @@ ARG DEBIAN_FRONTEND=noninteractive
 RUN apt-get update && \
     apt-get install --yes --no-install-recommends apt-utils && \
     apt-get install --yes --no-install-recommends \
-        ca-certificates git wget \
+        ca-certificates git wget zip \
         build-essential binutils ccache gdb mingw-w64 doxygen \
         cmake make pkg-config ninja-build \
         mesa-utils libgl1-mesa-dev libglu1-mesa-dev libgl1-mesa-dev \

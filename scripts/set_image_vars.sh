@@ -3,7 +3,7 @@
 ###############################################################################
 
 IMAGE_NAME="dear-imgui-cpp-builder"
-IMAGE_TAG="v1.0.0"
+IMAGE_TAG="v1.0.1"
 REGISTRY="docker.io"
 REGISTRY_REPO="jriosbyte/${IMAGE_NAME}"
 
